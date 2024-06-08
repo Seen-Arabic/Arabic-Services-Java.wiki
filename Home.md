@@ -1,5 +1,5 @@
 <div align="center">
-      <a href="/README_AR.md">
+      <a href="https://github.com/Seen-Arabic/Arabic-Services-Java/wiki/Home_AR">
     <img src="https://user-images.githubusercontent.com/48678280/174657158-9bc1a1d3-8d9c-4162-8d5b-71cc5d4c1fc6.png" alt="Arabic Services Java Logo">
       </a>
 </div>
